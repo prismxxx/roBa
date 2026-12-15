@@ -55,17 +55,17 @@
         };
 
         displaytoleft {
-            bindings = <&displaytoleft>;
+            bindings = <&kp LC(LEFT)>;
             key-positions = <30 31>;
         };
 
         displaytoright {
-            bindings = <&none>;
+            bindings = <&kp LC(RIGHT)>;
             key-positions = <31 32>;
         };
 
         displayout {
-            bindings = <&none>;
+            bindings = <&kp LC(DOWN_ARROW)>;
             key-positions = <31 30 32>;
         };
     };
