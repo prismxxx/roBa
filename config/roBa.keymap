@@ -65,7 +65,7 @@
         };
 
         displayout {
-            bindings = <&kp LC(DOWN_ARROW)>;
+            bindings = <&kp LC(UP_ARROW)>;
             key-positions = <31 30 32>;
         };
     };
